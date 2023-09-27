@@ -19,7 +19,7 @@
        บ้านหลังหนึ่ง
 
     >  ภาพประกอบจากธีมที่ได้มา
-       ![ธีมต้นแบบของConcept](https://drive.google.com/file/d/1y_ZXQ52jvJxUfhVB_JjI5RuKSM6WhWO0/view?usp=drive_link)
+       https://drive.google.com/file/d/1y_ZXQ52jvJxUfhVB_JjI5RuKSM6WhWO0/view?usp=drive_link
 
 
 2. งานอาร์ตทั้งหมด
@@ -66,10 +66,10 @@
 
 **ลิ้งค์เข้าเกม**
 
-https://scratch.mit.edu/projects/899267564
+     https://scratch.mit.edu/projects/899267564
 
-`ai.https://drive.google.com/file/d/15FacQtn0xpkfbqGniBeppuDmnWpF-Wfk/view?usp=drive_link`
-***
+     https://drive.google.com/file/d/15FacQtn0xpkfbqGniBeppuDmnWpF-Wfk/view?usp=drive_link
+
 
 
 **หน้าที่ของแต่ละคน**
