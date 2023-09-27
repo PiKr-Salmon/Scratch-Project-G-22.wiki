@@ -23,7 +23,16 @@
 
 
 2. งานอาร์ตทั้งหมด
-
+    > เกมจับผิดภาพ
+      https://drive.google.com/drive/folders/19i84Kq4pyq7ZhJFqk6dNh26FXq8Zi08A?usp=sharing
+    > คัทซีน
+      https://drive.google.com/drive/folders/1LomKTbrDXiZI0qyE9qA3u_KtFjROKBeh?usp=sharing
+    > หลักฐาน-บ้าน-
+      https://drive.google.com/drive/folders/17iaudPaFQZiwg025mQdLT8RiGUinEasQ
+    > หลักฐาน-ปราสาท-
+      https://drive.google.com/drive/folders/1su8ZYotoYNkxEGtHO2t_R6qo8AF56OTx
+    > IGA
+      https://drive.google.com/drive/folders/1vzR-97bOokA4RB5WNNLXdHXTQWP6ad-_
 
 3. วิธีการเล่น
   * เล่นโดยการใช้ ปุ่มลูกศร ขึ้น-ลง-ซ้าย-ขวา
@@ -31,10 +40,8 @@
 
 4. ความเกี่ยวข้องของหลักฐาน
   * หลักฐานที่ได้วางไว้ทั้งหมดมีผลต่อฉากจบและแนวการกระทำบางอย่าง 
-     1. 
-
-
-
+     part 1 บ้าน: ต้องเก็บหลักฐานให้ได้อย่างน้อย 4 ใน 6 เพื่อที่จะสามารถผ่านเงื่อนไขและไปยัง part 2 ปราสาทได้
+     part 2 ปราสาท: ต้องเก็บหลักฐานให้ครบเพื่อจบเกม
 ***
 
 
