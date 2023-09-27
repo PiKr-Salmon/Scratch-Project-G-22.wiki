@@ -23,6 +23,10 @@
 
 
 2. งานอาร์ตทั้งหมด
+    > ปกเกม
+     ![image](https://github.com/PiKr-Salmon/Scratch-Project-G-22/assets/141765810/f25bd02f-0fc4-4904-bcbc-6073215d13fb)
+
+
     > เกมจับผิดภาพ
       https://drive.google.com/drive/folders/19i84Kq4pyq7ZhJFqk6dNh26FXq8Zi08A?usp=sharing
 
@@ -58,10 +62,6 @@
      part 2 ปราสาท: ต้องเก็บหลักฐานให้ครบเพื่อจบเกม
 ***
 
-
-### ปกเกม ### 
-![image](https://github.com/PiKr-Salmon/Scratch-Project-G-22/assets/141765810/f25bd02f-0fc4-4904-bcbc-6073215d13fb)
-### 
 
 
 **ลิ้งค์เข้าเกม**
