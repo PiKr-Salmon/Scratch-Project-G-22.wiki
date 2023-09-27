@@ -39,7 +39,7 @@
       https://drive.google.com/drive/folders/1vzR-97bOokA4RB5WNNLXdHXTQWP6ad-_
 
     > ด้าน
-      ![](https://github.com/PiKr-Salmon/Scratch-Project-G-22/issues/22#issue-1893657474)
+      ![](https://user-images.githubusercontent.com/141807812/267525364-fb14339f-9cb7-4754-827e-cf680e3717f9.jpg)
 
 3. วิธีการเล่น
   * เล่นโดยการใช้ ปุ่มลูกศร ขึ้น-ลง-ซ้าย-ขวา
