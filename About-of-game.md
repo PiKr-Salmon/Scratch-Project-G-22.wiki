@@ -38,6 +38,8 @@
     > IGA
       https://drive.google.com/drive/folders/1vzR-97bOokA4RB5WNNLXdHXTQWP6ad-_
 
+    > ด้าน
+
 3. วิธีการเล่น
   * เล่นโดยการใช้ ปุ่มลูกศร ขึ้น-ลง-ซ้าย-ขวา
     https://drive.google.com/file/d/1br52uajQkuOhAt-_2lGzj3YykETW77-r/view
