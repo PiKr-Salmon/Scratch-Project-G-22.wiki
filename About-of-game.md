@@ -40,7 +40,7 @@
 
 3. วิธีการเล่น
   * เล่นโดยการใช้ ปุ่มลูกศร ขึ้น-ลง-ซ้าย-ขวา
-    > ![วิธีการเล่นเกม](https://drive.google.com/file/d/1br52uajQkuOhAt-_2lGzj3YykETW77-r/view?usp=drive_link)
+    https://drive.google.com/file/d/1br52uajQkuOhAt-_2lGzj3YykETW77-r/view
 
 4. ความเกี่ยวข้องของหลักฐาน
   * หลักฐานที่ได้วางไว้ทั้งหมดมีผลต่อฉากจบและแนวการกระทำบางอย่าง 
